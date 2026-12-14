@@ -1,6 +1,6 @@
 # Exponential lower bounds for Wolfe's method and exact full correction
 
-Paper: *Exponential lower bounds for Wolfe's method and exact full correction* (link to be added).
+Paper: *Exponential lower bounds for Wolfe's method and exact full correction* ([doi:10.5281/zenodo.25175872](https://doi.org/10.5281/zenodo.25175872)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 
