@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "Exponential lower bounds for Wolfe's method and exact full correction: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/wolfe-exponential-lower-bounds"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-13
+keywords:
+  - "Wolfe's method"
+  - "minimum-norm point"
+  - "linear-optimization insertion rule"
+  - "submodular base polytope"
+  - "exponential lower bound"
+  - "cutting planes"
